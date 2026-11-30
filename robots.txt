@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaizen.co.il/sitemap-index.xml
